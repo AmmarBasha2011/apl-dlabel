@@ -1,0 +1,20 @@
+{
+  "name": "dlabel",
+  "package": "dlabel",
+  "version": "1.0.0",
+  "title": "مكتبة dlabel — مكتبة dlabel للغة APL للغة APL",
+  "description": "مكتبة dlabel للغة APL. كلمات عربية للغة APL تلف حزمة dlabel.",
+  "entry": "dlabel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dlabel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dlabel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dlabel"
+}
